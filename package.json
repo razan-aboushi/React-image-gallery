@@ -1,0 +1,105 @@
+{
+  "name": "react-perfect-gallery",
+  "version": "1.0.2",
+  "description": "🖼️ Modern React image gallery component with touch gestures, infinite scrolling, zoom, and beautiful UI. Mobile-first design with TypeScript support.",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "build:lib": "tsc && rollup -c",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "prepublishOnly": "npm run build:lib"
+  },
+  "keywords": [
+    "react",
+    "react-component",
+    "gallery",
+    "image-gallery",
+    "lightbox",
+    "modal",
+    "images",
+    "photo-gallery",
+    "responsive",
+    "mobile",
+    "mobile-first",
+    "touch",
+    "swipe",
+    "gestures",
+    "zoom",
+    "pinch-zoom",
+    "infinite-scroll",
+    "carousel",
+    "slider",
+    "typescript",
+    "accessible",
+    "a11y",
+    "keyboard-navigation",
+    "performance",
+    "lazy-loading",
+    "modern",
+    "beautiful",
+    "ui",
+    "component-library",
+    "frontend",
+    "javascript"
+  ],
+  "author": {
+    "name": "Razan Aboushi",
+    "email": "contact@example.com",
+    "url": "https://github.com/razan-aboushi"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/razan-aboushi/React-image-gallery#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/razan-aboushi/React-image-gallery.git"
+  },
+  "bugs": {
+    "url": "https://github.com/razan-aboushi/React-image-gallery/issues"
+  },
+  "dependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-typescript": "^11.1.5",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "react-refresh": "^0.18.0",
+    "react-scripts": "5.0.1",
+    "rollup": "^4.9.0",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "rollup-plugin-postcss": "^4.0.2",
+    "typescript": "^5.2.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
