@@ -32,9 +32,9 @@ npm install react-perfect-gallery
 
 ```tsx
 import React, { useState } from 'react';
-import Gallery from 'react-perfect-gallery';
-import { GalleryImage } from 'react-perfect-gallery';
+import { Gallery, GalleryImage } from 'react-perfect-gallery';
 
+// if you use types use it, if not you can remove it
 const images: GalleryImage[] = [
   {
     src: 'https://example.com/image1.jpg',
@@ -48,17 +48,45 @@ function App() {
   const [isOpen, setIsOpen] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
 
+  const openGallery = (index: number) => {
+    setCurrentIndex(index);
+    setIsOpen(true);
+  };
+
+  const closeGallery = () => {
+    setIsOpen(false);
+  };
+
   return (
     <div>
-      <button onClick={() => setIsOpen(true)}>
-        Open Gallery
-      </button>
+      <div className="thumbnail-grid">
+        {images.map((image, index) => (
+          <div
+            key={index}
+            className="thumbnail-item"
+            onClick={() => openGallery(index)}
+          >
+            <img
+              src={image.thumbnail}
+              alt={image.alt}
+              className="thumbnail-image"
+            />
+            <div className="thumbnail-overlay">
+              <span className="view-icon">🔍</span>
+            </div>
+          </div>
+        ))}
+      </div>
       
       <Gallery
         images={images}
         isOpen={isOpen}
-        onClose={() => setIsOpen(false)}
         initialIndex={currentIndex}
+        onClose={closeGallery}
+        enableZoom={true}
+        enableSwipe={true}
+        infiniteScroll={true}
+        showThumbnails={true}
       />
     </div>
   );
