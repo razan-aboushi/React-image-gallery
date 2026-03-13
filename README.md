@@ -21,7 +21,14 @@ A modern, lightweight, and beautiful image gallery React component with mobile-f
 npm install react-perfect-gallery
 ```
 
-## 🚀 Quick Start
+## � Screenshots
+
+### Desktop View
+<img src="https://github.com/razan-aboushi/React-image-gallery/blob/main/image_gallery_desktop.png?raw=true" alt="Desktop Gallery" width="800">
+
+### Mobile View
+<img src="https://github.com/razan-aboushi/React-image-gallery/blob/main/image_gallery_mobile.png?raw=true" alt="Mobile Gallery" width="300">
+## �� Quick Start
 
 ```tsx
 import React, { useState } from 'react';
@@ -297,23 +304,23 @@ Override default styles using these CSS classes:
 
 ```tsx
 <Gallery
-  images={images}
-  isOpen={isOpen}
-  onClose={handleClose}
-  infiniteScroll={true}
-  centerNavigation={true}
-  showThumbnails={true}
-  enableZoom={true}
-  enableSwipe={true}
-  customStyles={{
-    modal: { background: 'rgba(0, 0, 0, 0.95)' },
-    content: { borderRadius: '20px' }
-  }}
-  customCounter={(current, total) => (
-    <span style={{ color: 'white' }}>
+    images={images}
+    isOpen={isOpen}
+    onClose={handleClose}
+    infiniteScroll={true}
+    centerNavigation={true}
+    showThumbnails={true}
+    enableZoom={true}
+    enableSwipe={true}
+    customStyles={{
+        modal: { background: 'rgba(0, 0, 0, 0.95)' },
+        content: { borderRadius: '20px' }
+    }}
+    customCounter={(current, total) => (
+        <span style={{ color: 'white' }}>
       📸 {current} / {total}
     </span>
-  )}
+    )}
 />
 ```
 
